@@ -29,6 +29,6 @@ A real-time messaging application built with Flutter and Firebase Cloud Firestor
 
 ## Screenshots
 
-1. **Sending a Message (Device 1):** `![Device 1](screenshots/send.png)`
-2. **Real-Time Sync Confirmation (Devices 1&2):** `![Devices 1&2](screenshots/sync.png)`
-3. **Firebase Console Database View (Database):** `![Database](database.png)`
+1. **Sending a Message (Device 1):** ![Device 1](screenshots/send.png)
+2. **Real-Time Sync Confirmation (Devices 1&2):** ![Devices 1&2](screenshots/sync.png)
+3. **Firebase Console Database View (Database):** ![Database](database.png)
